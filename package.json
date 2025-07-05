@@ -6,13 +6,13 @@
   "author": "Masaharu TASHIRO <masatsr.kit@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "start": "TS_NODE_FILES=true ts-node -r tsconfig-paths/register src/index.ts",
+    "start": "node init && TS_NODE_FILES=true ts-node -r tsconfig-paths/register src/index.ts",
     "lint": "eslint 'src/**/*.ts'",
     "fix": "yarn lint --fix"
   },
   "dependencies": {
     "@slack/web-api": "^6.13.0",
-    "dotenv": "^16.5.0",
+    "dotenv": "^16.6.1",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^4.9.5"
